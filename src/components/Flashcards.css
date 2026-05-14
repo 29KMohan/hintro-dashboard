@@ -1,0 +1,79 @@
+.flashcards-page h1{
+  color:white;
+  margin-bottom:30px;
+}
+
+.flashcards-grid{
+  display:grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(260px, 300px)
+    );
+
+  gap:25px;
+}
+
+.flash-card{
+
+  min-height:220px;
+
+  padding:30px;
+
+  border-radius:26px;
+
+  background:
+    rgba(255,255,255,.05);
+
+  border:
+    1px solid rgba(255,255,255,.08);
+
+  backdrop-filter:
+    blur(20px);
+
+  color:white;
+
+  cursor:pointer;
+
+  transition:.4s;
+
+  position:relative;
+
+  overflow:hidden;
+}
+
+.flash-card:hover{
+
+  transform:
+    translateY(-8px)
+    scale(1.03);
+
+  box-shadow:
+    0 20px 40px rgba(0,0,0,.35);
+}
+
+.flash-card h2{
+  margin-bottom:20px;
+
+  font-size:24px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #8b5cf6,
+      #06b6d4
+    );
+
+  background-clip:text;
+  -webkit-background-clip:text;
+
+  -webkit-text-fill-color:
+    transparent;
+}
+
+.flash-card p{
+  color:#cbd5e1;
+
+  line-height:1.6;
+}
